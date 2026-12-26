@@ -4,6 +4,10 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/portfolio-preflight/archive/refs/heads/main.zip)
 
+<a href="https://sebguo.github.io/agent-skills/media/caseforge-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/caseforge-pro.png" alt="CaseForge Pro" title="CaseForge Pro"></a>
+
+**[观看 30 秒演示 ↗](https://sebguo.github.io/agent-skills/#demo-caseforge-pro)**
+
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 把获准公开的项目资料整理成案例  
