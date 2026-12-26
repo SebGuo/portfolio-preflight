@@ -10,3 +10,15 @@ Inspect code before execution. Use isolated temporary data without credentials, 
 Report blockers before visual polish. Include path, observed versus expected, confidence and minimal fix. Never publish or change workflows under audit authority alone.
 
 For generated pages compare the source template, generator, committed output and served version. Match each CI result to its exact revision and job. Distinguish a failed build, a cancelled run and an unverified deployment. A later green run alone cannot verify the intended page.
+
+## Decision checks
+
+Check four layers independently. Inspect code and pinned inputs at a revision. Compare generated values with the README. Verify the deployed URL serves that revision and test a narrow viewport for overflow and keyboard access. Record tested URL, revision, viewport, expected and actual result. A successful build alone cannot certify deployment.
+
+## Worked example
+
+CI passed but the live chart is stale. What failed?
+
+Compare the deployed artifact with the build revision.
+
+**Boundary case** — Only a screenshot is available. Leave deployment and keyboard behaviour unverified.
