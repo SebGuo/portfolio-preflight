@@ -4,6 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/portfolio-preflight/archive/refs/heads/main.zip)
 
+> [!TIP]
+> **[Try the free example](EXAMPLES.md)**  
+> Turn approved project notes into a case study  
+> **[View CaseForge Pro · $14.99](https://www.agensi.io/skills/caseforge-pro?utm_source=gh_portfoliopreflight_0)**
+
 Two GitHub portfolio review skills for testing dashboard links, checking build output and keeping audits within scope.
 
 By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/#portfolio-preflight) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
