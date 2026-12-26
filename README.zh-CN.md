@@ -4,6 +4,10 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/portfolio-preflight/archive/refs/heads/main.zip)
 
+两项 GitHub 作品集审查技能，检查链接、构建结果与操作权限。
+
+[Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/#portfolio-preflight) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 > README 指向看板。第 42 次构建已通过，线上标题却仍是第 41 版。能标记为验证通过吗？
 
 **第 42 次构建通过。公开页面仍显示旧标题，部署结果待核实。**
