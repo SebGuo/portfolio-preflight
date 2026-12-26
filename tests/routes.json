@@ -1,0 +1,16 @@
+[
+  {
+    "skill": "github-portfolio-qa",
+    "accept": "Check whether the latest dashboard build reached the public page.",
+    "accept_zh": "核查作品集链接、构建记录和线上看板",
+    "reject": "I cancelled the website changes. What can this CV audit still touch?",
+    "route_instead": "workflow-isolation"
+  },
+  {
+    "skill": "workflow-isolation",
+    "accept": "I cancelled the website changes. What can this CV audit still touch?",
+    "accept_zh": "隔离不同项目的授权和取消指令",
+    "reject": "Check whether the latest dashboard build reached the public page.",
+    "route_instead": "github-portfolio-qa"
+  }
+]

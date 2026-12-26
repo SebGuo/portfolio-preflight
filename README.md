@@ -1,2 +1,32 @@
-# portfolio-preflight
-Will your portfolio work for a recruiter? Two agent skills to check GitHub Pages, dashboards, build output and review permissions.
+# Portfolio Preflight
+
+**The build passed. What did the recruiter see?**
+
+[简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/portfolio-preflight/archive/refs/heads/main.zip)
+
+> The README points to a dashboard. Build 42 passed. The public page still shows the title from build 41. Can I mark the site verified?
+
+**Build 42 passed. The public page still shows the old title. Deployment remains unverified.**
+
+Compare the source template, generated page, deployed revision and public URL. A stale title alone cannot identify the cause.
+
+## Try one skill
+
+```sh
+npx skills add SebGuo/portfolio-preflight --skill github-portfolio-qa
+```
+
+Review the [instructions](skills/github-portfolio-qa/SKILL.md) before installing. The command uses the [Skills CLI](https://github.com/vercel-labs/skills). To try it manually, copy the selected folder to your project’s `.agents/skills/` or `.claude/skills/` directory. Start a new session and try the example above with fictional data.
+
+## Choose by task
+
+| Skill | Example request |
+|---|---|
+| [github-portfolio-qa](skills/github-portfolio-qa/SKILL.md) | Check whether the latest dashboard build reached the public page. |
+| [workflow-isolation](skills/workflow-isolation/SKILL.md) | I cancelled the website changes. What can this CV audit still touch? |
+
+## Verify your copy
+
+Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
+
+[All 16 skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
