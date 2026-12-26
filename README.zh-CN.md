@@ -4,6 +4,11 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/portfolio-preflight/archive/refs/heads/main.zip)
 
+> [!TIP]
+> **[免费查看案例](EXAMPLES.md)**  
+> 把获准公开的项目资料整理成案例  
+> **[查看 CaseForge Pro · $14.99](https://www.agensi.io/skills/caseforge-pro?utm_source=gh_portfoliopreflight_1)**
+
 两项 GitHub 作品集审查技能，检查链接、构建结果与操作权限。
 
 [Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/#portfolio-preflight) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
