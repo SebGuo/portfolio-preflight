@@ -1,0 +1,20 @@
+# Sebastian Guo | Agent skills
+
+> Public, evidence-led workflows. Each skill has one canonical collection. The bundle mirrors these skills. Do not count the copies twice.
+
+## Guides
+
+- [Portfolio](https://sebguo.github.io/agent-skills/)
+- [Trend dashboard](https://sebguo.github.io/agent-skills/trends/)
+- [Machine-readable catalogue](https://raw.githubusercontent.com/SebGuo/fintech-agent-skills/main/collections.json)
+- [English](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.md)
+- [zh-CN](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
+- [es](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.es.md)
+- [ja](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ja.md)
+- [ko](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ko.md)
+
+## Portfolio Preflight
+
+- [Examples](https://github.com/SebGuo/portfolio-preflight/blob/main/EXAMPLES.md)
+- [github-portfolio-qa](https://raw.githubusercontent.com/SebGuo/portfolio-preflight/main/skills/github-portfolio-qa/SKILL.md): Check portfolio repositories, dashboards and public links. Use for reproducibility, consistency and release audits.
+- [workflow-isolation](https://raw.githubusercontent.com/SebGuo/portfolio-preflight/main/skills/workflow-isolation/SKILL.md): Keep career tasks within the current authorised scope. Use when separating projects, chats or automation permissions.
