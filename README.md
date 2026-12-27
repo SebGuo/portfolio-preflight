@@ -11,7 +11,7 @@
 > [!TIP]
 > **[Try the free example](EXAMPLES.md)**  
 > Turn approved project notes into a case study  
-> **[View CaseForge Pro · $14.99](https://www.agensi.io/skills/caseforge-pro?utm_source=gh_portfoliopreflight_0)**
+> **[View CaseForge Pro · $14.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/caseforge-pro&utm_source=gh_preflight_en_caseforge1)**
 
 Two GitHub portfolio review skills for testing dashboard links, checking build output and keeping audits within scope.
 
@@ -45,3 +45,5 @@ Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test ca
 [All skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
 
 [Paired evaluation guide](tests/USAGE.md) · Includes bilingual prompts, boundary cases and release checksums.
+
+I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
