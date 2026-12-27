@@ -11,7 +11,7 @@
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 把获准公开的项目资料整理成案例  
-> **[查看 CaseForge Pro · $14.99](https://www.agensi.io/skills/caseforge-pro?utm_source=gh_portfoliopreflight_1)**
+> **[查看 CaseForge Pro · $14.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/caseforge-pro&utm_source=gh_preflight_zh_caseforge1)**
 
 两项 GitHub 作品集审查技能，检查链接、构建结果与操作权限。
 
@@ -45,3 +45,5 @@ npx skills add SebGuo/portfolio-preflight --skill github-portfolio-qa
 [全部技能](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
 
 [配对评测说明](tests/USAGE.md) · 含中英文测试、边界案例及版本校验。
+
+我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
